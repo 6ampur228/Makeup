@@ -1,6 +1,6 @@
 # Makeup Game
 
-[![Видео](https://img.youtube.com/vi/9WEgbayq1GQ/0.jpg)](https://youtu.be/lbCqN8rnSC8)
+[![Видео](https://youtu.be/lbCqN8rnSC8)](https://youtu.be/lbCqN8rnSC8)
 
 1. Управление взаимодействиями
 
