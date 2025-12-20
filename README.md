@@ -1,5 +1,7 @@
 # Makeup Game
 
+[![Видео](https://img.youtube.com/vi/9WEgbayq1GQ/0.jpg)](https://youtu.be/lbCqN8rnSC8)
+
 1. Управление взаимодействиями
 
 TapManager — обработчик кликов/тапов, определяет, на что нажал игрок (Item, ColorPicker(цвет для кисточки) и тд) и вызывает соответствующие события.
